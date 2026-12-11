@@ -1,0 +1,1 @@
+**go-killswitch** : kill your server from anywhere, anytime, with the push of a button.
